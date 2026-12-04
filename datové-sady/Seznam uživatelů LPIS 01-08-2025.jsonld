@@ -30,7 +30,7 @@
       "farmers list"
     ]
   },
-  "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/NEVER",
+  "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/ANNUAL_2",
   "dokumentace": "https://mze.gov.cz/public/portal/mze/farmar/LPIS",
   "téma": [
     "http://publications.europa.eu/resource/authority/data-theme/AGRI"
